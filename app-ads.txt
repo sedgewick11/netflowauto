@@ -2,5 +2,6 @@
 google.com, pub-8956537326014032, DIRECT, f08c47fec0942fa0
 # meta
 facebook.com, 1886689779380460, DIRECT, c3e20eee3f780d68
+facebook.com, 2233185664214593, RESELLER, c3e20eee3f780d68
 # admob
 google.com, pub-8326217282709950, DIRECT, f08c47fec0942fa0
